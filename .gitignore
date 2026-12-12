@@ -13,4 +13,6 @@ uploads/
 *.db
 demo/
 tests/
+AGENTS.md
+STATE.md
 data/
