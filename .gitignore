@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.json
+!pyproject.toml
+input_invoices/
+output/
+processed/
+real_test/
+.pytest_cache/
+uploads/
+*.db
+demo/
+tests/
+data/

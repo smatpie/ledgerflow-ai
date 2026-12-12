@@ -1,0 +1,12 @@
+services:
+  ledgerflow:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./input_invoices:/app/input_invoices
+      - ./output:/app/output
+    restart: unless-stopped
